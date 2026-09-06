@@ -27,28 +27,12 @@ export const faqData: FAQItem[] = [
     answer: "Yes, we welcome both walk-ins and table reservations. For those dining at home, you can easily order pickup or delivery directly through our website or by calling us at +1 (213) 388-8513."
   },
   {
-    question: "Is Nandarang a good late-night Korean restaurant in Koreatown LA?",
-    answer: "Yes. Nandarang is open daily until 2:00 AM, making it a strong option for late-night Korean food, Korean bar plates, soju, beer, and cocktails in Koreatown Los Angeles."
-  },
-  {
     question: "Where can I view the Nandarang menu?",
     answer: "You can view the full Nandarang menu as a PDF from the menu section on this page. The menu includes Korean favorites, fusion plates, salads, bar snacks, draft beer, soju, sake, spirits, wine, and cocktails."
   },
   {
-    question: "Does Nandarang have happy hour?",
-    answer: "Yes. Nandarang offers daily happy hour from 12:00 PM to 7:00 PM with select drink and food specials. Availability can change, so check the current menu or call the restaurant for details."
-  },
-  {
     question: "What types of drinks are available at Nandarang?",
     answer: "Nandarang has a full bar with rotating draft beer, bottled and canned beer, soju, sake, wine, spirits, whiskey, and handcrafted cocktails."
-  },
-  {
-    question: "What area of Los Angeles is Nandarang near?",
-    answer: "Nandarang is located on W 6th St in Koreatown Los Angeles, near the Wilshire and Western area and close to many K-town nightlife and dining destinations."
-  },
-  {
-    question: "Does Nandarang serve Korean fusion food?",
-    answer: "Yes. Alongside classic Korean dishes, Nandarang serves Korean fusion items such as bulgogi tacos, spicy pork bulgogi tacos, seafood pasta, corn cheese, and shareable bar plates."
   },
   {
     question: "How do I contact Nandarang?",

@@ -18,8 +18,8 @@ const sourceSans3 = Source_Sans_3({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://nandarangla.com"),
-  title: "Nandarang Korean Restaurant & Bar | Koreatown LA Late Night Dining",
-  description: "Nandarang is a Korean restaurant and bar in Koreatown Los Angeles serving Korean food, fusion dishes, soju, cocktails, draft beer, daily happy hour, and late-night dining until 2 AM.",
+  title: "Nandarang Koreatown LA | Late-Night Korean Restaurant",
+  description: "Nandarang serves Korean comfort food, fusion plates, soju, cocktails, and daily happy hour in Koreatown Los Angeles. Open every day until 2 AM.",
   keywords: "Nandarang, Korean restaurant Koreatown LA, Korean bar Los Angeles, Koreatown late night food, Korean fusion restaurant LA, soju bar Koreatown, happy hour Koreatown, Korean fried chicken Los Angeles, Korean restaurant near Wilshire Los Angeles",
   applicationName: "Nandarang Restaurant & Bar",
   authors: [{ name: "Nandarang Restaurant & Bar" }],
@@ -32,8 +32,8 @@ export const metadata: Metadata = {
     apple: "/nandarang-favicon.png",
   },
   openGraph: {
-    title: "Nandarang Korean Restaurant & Bar | Koreatown LA",
-    description: "Koreatown LA Korean food, fusion dishes, happy hour, soju, cocktails, draft beer, and late-night dining until 2 AM.",
+    title: "Nandarang Koreatown LA | Late-Night Korean Restaurant",
+    description: "Korean comfort food, fusion plates, soju, cocktails, and daily happy hour in Koreatown Los Angeles. Open every day until 2 AM.",
     url: "https://nandarangla.com",
     siteName: "Nandarang Restaurant & Bar",
     locale: "en_US",
@@ -49,8 +49,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Nandarang Korean Restaurant & Bar | Koreatown LA",
-    description: "Korean food, soju, cocktails, happy hour, and late-night dining in Koreatown Los Angeles.",
+    title: "Nandarang Koreatown LA | Late-Night Korean Restaurant",
+    description: "Korean comfort food, fusion plates, soju, cocktails, and daily happy hour in Koreatown Los Angeles. Open every day until 2 AM.",
     images: ["/og-image.png"],
   },
   alternates: {

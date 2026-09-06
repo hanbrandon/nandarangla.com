@@ -13,6 +13,15 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      ...[
+        "/wp-content/uploads/2023/12/NANDARANG-RESTAURANT-BAR-KOREATOWN-MENU-2024.pdf",
+        "/wp-content/uploads/2023/12/NANDARANG-RESTAURANT-BAR-KOREATOWN-DINNER-MENU-2024.pdf",
+        "/wp-content/uploads/2023/12/NANDARANG-RESTAURANT-BAR-KOREATOWN-LUNCH-MENU-2024.pdf",
+      ].map((source) => ({
+        source,
+        destination: "/menu.pdf",
+        permanent: true,
+      })),
       {
         source: "/:path*",
         has: [
